@@ -1,3 +1,7 @@
+# BARTEC: Replay-based Adaptive Routing for Time Series Continual Anomaly Detection
+
+Code for the paper *BARTEC: Replay-based Adaptive Routing for Time Series Continual Anomaly Detection*, published at the International Joint Conference on Neural Networks (IJCNN) 2026.
+
 ## Running Experiments
 
 This project was designed for an HPC environment using `sbatch`.
@@ -38,3 +42,18 @@ number_of_datasets × number_of_models × number_of_replays × number_of_attempt
 
 - **`models`**  
   Model implementations.
+
+---
+
+## Citation
+
+If you use this code or find our work useful, please cite:
+
+```bibtex
+@inproceedings{tempka2026bartec,
+  title     = {{BARTEC}: Replay-based Adaptive Routing for Time Series Continual Anomaly Detection},
+  author    = {Tempka, Bartlomiej and Corizzo, Roberto and Faber, Kamil},
+  booktitle = {2026 International Joint Conference on Neural Networks (IJCNN)},
+  year      = {2026}
+}
+```
